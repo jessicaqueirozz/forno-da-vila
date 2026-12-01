@@ -9,7 +9,7 @@ O projeto tem como objetivo apresentar a pizzaria ao público, divulgar seus pro
 
 A história do Forno da Vila começou com a venda de pizzas para vizinhos e pessoas próximas. Em 2020, a família investiu em um forno a lenha, dando início a uma nova fase do negócio, com produção artesanal e entregas no bairro.
 
-Site publicado: https://andersongomesmeireles.github.io/acai-da-rita/
+Site publicado: https://jessicaqueirozz.github.io/forno-da-vila/
 
 # Funcionalidades do site
 
