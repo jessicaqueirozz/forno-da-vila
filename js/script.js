@@ -72,7 +72,7 @@ form.addEventListener("submit", function (evento) {
   }
 
   if (valido) {
-    confirmacao.textContent = "Pedido de pizza recebido!, " + campoNome.value.trim() + "! Vamos responder pelo WhatsApp.";
+    confirmacao.textContent = "Pedido de pizza recebido, " + campoNome.value.trim() + "! Vamos responder pelo WhatsApp.";
     form.reset();
   }
 });
